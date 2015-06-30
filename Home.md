@@ -6,6 +6,6 @@ Welcome to the spinach wiki!
 * [[Unix Domain Sockets|Unix-Domain-Sockets]]
 * [[Client options|https://github.com/mp911de/lettuce/wiki/Client-options]]
 * [[Asynchronous Connections|Asynchronous-Connections]]
-* [[Codecs|Codecs]]
+* [[Codecs|https://github.com/mp911de/lettuce/wiki/Codecs]]
 * [[Download|Download]]
 * [Releases](https://github.com/mp911de/spinach/releases)
