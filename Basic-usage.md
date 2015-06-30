@@ -31,9 +31,17 @@ The DisqueURI contains the host/port and can carry authentication details. On a 
 
 A Disque URI can also be created from an URI string. Supported formats are:
 
-* `disque://[password@]host[:port][,host2[:port2]][,hostN[:port2N]]` Plaintext Disque connection
-* `disques://[password@]host[:port][,host2[:port2]][,hostN[:port2N]]` [SSL](SSL-Connections) Disque connection
-* `disque-socket://socket-path` Connecting to a [Unix Domain Socket](Unix Domain Sockets)
+* `disque://[password@]host[:port][,host2[:port2]][,hostN[:port2N]]`
+
+    Plaintext Disque connection
+
+* `disques://[password@]host[:port][,host2[:port2]][,hostN[:port2N]]` 
+
+    [SSL](SSL-Connections) Disque connection
+
+* `disque-socket://socket-path` 
+
+    Connecting to a [Unix Domain Socket](Unix Domain Sockets)
 
 ## Exceptions
 
