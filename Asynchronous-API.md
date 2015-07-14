@@ -2,10 +2,10 @@ spinach is built on netty that is a multithreaded, event-driven IO framework. Al
 
 There are several ways how to wait or get notified in case a future completes:
 
-1. RedisFuture.get() / RedisFuture.get(long timeout, TimeUnit unit)
-2. while(!RedisFuture.isDone())
-3. RedisFuture.await(long timeout, TimeUnit unit)
-4. RedisFuture.thenAccept(Consumer<? super T> action)
+1. `RedisFuture.get()` / `RedisFuture.get(long timeout, TimeUnit unit)`
+2. `while(!RedisFuture.isDone())`
+3. `RedisFuture.await(long timeout, TimeUnit unit)`
+4. `RedisFuture.thenAccept(Consumer<? super T> action)`
 
 Futures of spinach also carry exceptions, if any occurred. If you call the `get()` method and an exception occurred, this exception will be rethrown wrapped within an `ExecutionException`.
 
