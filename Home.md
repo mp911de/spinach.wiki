@@ -1,11 +1,10 @@
-Welcome to the spinach wiki!
-============================
+Welcome to the spinach wiki! You can find topics in the sidebar on the right.
 
-* [[Basic usage|Basic-usage]]
-* [[SSL Connections|SSL-Connections]]
-* [[Unix Domain Sockets|Unix-Domain-Sockets]]
-* [[Client options|https://github.com/mp911de/lettuce/wiki/Client-options]]
-* [[Asynchronous Connections|Asynchronous-Connections]]
-* [[Codecs|https://github.com/mp911de/lettuce/wiki/Codecs]]
-* [[Download|Download]]
-* [Releases](https://github.com/mp911de/spinach/releases)
+
+## Quick navigation
+
+| Overview            | Getting started             | Downloads          | Technical Documentation              |
+|---------------------|---------------------------------|--------------------|--------------------------------------|
+| [[assets/lightbulb-o_969696_64.png]] | [[assets/fighter-jet_969696_64.png]] | [[assets/cloud-download_969696_64.png]] | [[assets/book_969696_64.png]] |
+| [[About spinach|About spinach]] | [[Getting started|Getting-Started]]     | [[Download|Download]] | [[Technical Documentation|Technical Documentation]]|
+| Introducing spinach - why it's build and what it does | How to contribute | A step-by-step guide to use spinach | Detailed technical documentation on spinach |
