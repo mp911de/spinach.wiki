@@ -11,7 +11,7 @@ guidelines before reporting a new lettuce issue or open a pull request.
 If you have any questions about the lettuce usage or want to share some information with the
 community, please go to one of the following places:
 
-* [Github issues](https://github.com/mp911de/spinach)
+* [Github issues](https://github.com/mp911de/spinach/issues)
 
 More resources:
 
