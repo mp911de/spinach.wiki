@@ -17,11 +17,11 @@ Redis supports 400+ commands. These commands are grouped within multiple interfa
 ## Synchronous
 
 ### Complete API
-* [DisqueCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/api/sync/RedisCommands.html)
+* [DisqueCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/api/sync/DisqueCommands.html)
 
 ### Segregated API
 * [DisqueJobCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/api/sync/DisqueJobCommands.html)
-* [DisqueQueueCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/cluster/api/sync/DisqueQueueCommands.html)
+* [DisqueQueueCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/api/sync/DisqueQueueCommands.html)
 * [DisqueServerCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/api/sync/DisqueServerCommands.html)
 
 ## Asynchronous
@@ -30,7 +30,7 @@ Redis supports 400+ commands. These commands are grouped within multiple interfa
 
 ### Segregated API
 * [DisqueJobAsyncCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/api/async/DisqueJobAsyncCommands.html)
-* [DisqueQueueAsyncCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/cluster/api/async/DisqueQueueAsyncCommands.html)
+* [DisqueQueueAsyncCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/api/async/DisqueQueueAsyncCommands.html)
 * [DisqueServerAsyncCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/api/async/DisqueServerAsyncCommands.html)
 
 ## Reactive
@@ -39,7 +39,7 @@ Redis supports 400+ commands. These commands are grouped within multiple interfa
 
 ### Segregated API
 * [DisqueJobReactiveCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/api/rx/DisqueJobReactiveCommands.html)
-* [DisqueQueueReactiveCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/cluster/api/rx/DisqueQueueReactiveCommands.html)
+* [DisqueQueueReactiveCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/api/rx/DisqueQueueReactiveCommands.html)
 * [DisqueServerReactiveCommands](http://spinach.paluch.biz/apidocs/biz/paluch/spinach/api/rx/DisqueServerReactiveCommands.html)
 
 
