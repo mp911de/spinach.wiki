@@ -17,5 +17,5 @@ More resources:
 
 * [Javadoc](http://spinach.paluch.biz/apidocs/index.html)
 * Build status: [Travis CI](https://travis-ci.org/mp911de/spinach)
-* All versions: [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22biz.paluch.redis%22%20AND%20a%3A%22lettuce%22)
+* All versions: [Maven Central](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22biz.paluch.redis%22%20AND%20a%3A%22spinach%22)
 * Snapshots: [Sonatype OSS Repository](https://oss.sonatype.org/#nexus-search;gav~biz.paluch.redis~spinach~~~) 
