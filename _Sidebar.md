@@ -12,7 +12,7 @@
 * [[SSL Connections|SSL-Connections]]
 * [[Unix Domain Sockets|Unix-Domain-Sockets]]
 * [[Connection Events|https://github.com/mp911de/lettuce/wiki/Connection-Events]]
-* [[Command Interfaces API|Command-Interfaces]]
+* [[Command Interfaces|Command-Interfaces]]
 * [[Stateful Connections|Stateful-connections]]
 
 **Integration and Extension**
