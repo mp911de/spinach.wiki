@@ -8,7 +8,7 @@
 * [[Reactive API|Reactive-API]]
 
 **Advanced usage**
-* [[Client options]]
+* [[Client options|https://github.com/mp911de/lettuce/wiki/Client-options]]
 * [[SSL Connections|SSL-Connections]]
 * [[Unix Domain Sockets|Unix-Domain-Sockets]]
 * [[Connection Events|https://github.com/mp911de/lettuce/wiki/Connection-Events]]
