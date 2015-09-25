@@ -8,18 +8,20 @@ Releases of spinach are available in the maven central repository.
 <dependency>
   <groupId>biz.paluch.redis</groupId>
   <artifactId>spinach</artifactId>
-  <version>0.1</version>
+  <version>0.2</version>
 </dependency>
 ```
 
 
 You can download the versions alternatively direct using following links:
 
+ * [Version 0.2](http://search.maven.org/remotecontent?filepath=biz/paluch/redis/spinach/0.2/spinach-0.2.jar)
+ * [Version 0.1.1](http://search.maven.org/remotecontent?filepath=biz/paluch/redis/spinach/0.1.1/spinach-0.1.1.jar)
  * [Version 0.1](http://search.maven.org/remotecontent?filepath=biz/paluch/redis/spinach/0.1/spinach-0.1.jar)
 
 ## Snapshots
 
-Every successful build is deployed as snapshot to the Sonatype OSS Repository.
+Every successful build is deployed as a snapshot to the Sonatype OSS Repository.
 
 * Maven Repository URL: https://oss.sonatype.org/content/repositories/snapshots/
 * Browse: https://oss.sonatype.org/content/repositories/snapshots/biz/paluch/redis/spinach/
