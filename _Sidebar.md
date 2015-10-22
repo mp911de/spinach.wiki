@@ -9,6 +9,7 @@
 
 **Advanced usage**
 * [[QueueListener API|QueueListener API]]
+* [[SocketAddress Supplier API|SocketAddress Supplier API]]
 * [[Client options|https://github.com/mp911de/lettuce/wiki/Client-options]]
 * [[SSL Connections|SSL-Connections]]
 * [[Unix Domain Sockets|Unix-Domain-Sockets]]
