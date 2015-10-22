@@ -8,6 +8,7 @@
 * [[Reactive API|Reactive-API]]
 
 **Advanced usage**
+* [[QueueListener API|QueueListener API]]
 * [[Client options|https://github.com/mp911de/lettuce/wiki/Client-options]]
 * [[SSL Connections|SSL-Connections]]
 * [[Unix Domain Sockets|Unix-Domain-Sockets]]
