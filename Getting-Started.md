@@ -55,7 +55,7 @@ import java.util.concurrent.TimeUnit;
 and now, write your code:
 
 ```java
-DisqueClient disqueClient = new DisqueClient(DisqueURI.create("disque://password@localhost:7711"));
+DisqueClient disqueClient = DisqueClient.create(DisqueURI.create("disque://password@localhost:7711"));
 DisqueCommands<String, String> sync = disqueClient.connect().sync();
 
 sync.addjob("queue", "body", 1, TimeUnit.MINUTES);
