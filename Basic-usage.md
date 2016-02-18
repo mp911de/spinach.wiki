@@ -2,7 +2,7 @@ Basic Usage
 ============
 
 ```java
-DisqueClient client = new DisqueClient("host");
+DisqueClient client = DisqueClient.create("disque://host");
 DisqueConnection<String, String> connection = client.connect();
 DisqueCommands<String, String> sync = connection.sync();
 String jobId = sync.addjob("queue", "body", 1, TimeUnit.MINUTES);
