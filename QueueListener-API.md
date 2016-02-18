@@ -29,6 +29,8 @@ Subscription subscribe = getjobs.doOnNext(new Action1<Job<String, String>>() { /
 
 To be honest, the QueueListener API is just a side-product of the recommendation to keep track of the producer node id when receiving jobs. A client can optimize locality to connect directly the node that produces most of the received jobs. The QueueListenerFactory can initiate locality tracking for a particular observable and can enable periodically scheduled checks to switch to the node that produced the most received jobs.
 
+
+## Locality tracking
 The node switch can also be triggered directly on a `QueueListenerFactory` for all active listeners with enabled locality tracking.
 
 ```java
